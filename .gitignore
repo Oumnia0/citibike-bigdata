@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Citi Bike data
+data/
+# Secrets
+.env
